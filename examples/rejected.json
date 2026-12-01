@@ -1,0 +1,32 @@
+[
+  {
+    "row": 4,
+    "reason": "invalid id, title, category or price",
+    "record": {
+      "id": "4",
+      "title": "",
+      "category": "Stationery",
+      "price": "6.00"
+    }
+  },
+  {
+    "row": 5,
+    "reason": "invalid id, title, category or price",
+    "record": {
+      "id": "5",
+      "title": "Desk lamp",
+      "category": "Home",
+      "price": "-10"
+    }
+  },
+  {
+    "row": 9,
+    "reason": "could not convert string to float: 'invalid'",
+    "record": {
+      "id": 8,
+      "title": "Pencil",
+      "category": "Stationery",
+      "price": "invalid"
+    }
+  }
+]
